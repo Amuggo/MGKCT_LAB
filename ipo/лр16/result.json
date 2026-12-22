@@ -1,0 +1,34 @@
+{
+  "orders": {
+    "A": 40,
+    "B": 20
+  },
+  "links": [
+    "http://127.0.0.1:8000/items.json",
+    "http://127.0.0.1:8000/items.xml"
+  ],
+  "extended": {
+    "A": 45,
+    "B": 35
+  },
+  "external": {
+    "html": {
+      "date": "2026-12-22",
+      "error": "HTTP Error 403: Forbidden",
+      "curl_status": 200,
+      "data": []
+    },
+    "json": {
+      "date": "2026-12-22",
+      "status": 200,
+      "data": [
+        "python/cpython",
+        "https://github.com/python/cpython"
+      ]
+    },
+    "xml": {
+      "date": "2026-12-22",
+      "error": "HTTP Error 403: Forbidden"
+    }
+  }
+}
