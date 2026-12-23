@@ -13,21 +13,15 @@
   },
   "external": {
     "html": {
-      "date": "2026-12-22",
-      "error": "HTTP Error 403: Forbidden",
-      "curl_status": 200,
-      "data": []
+      "date": "2026-12-23",
+      "error": "HTTP Error 403: Forbidden"
     },
     "json": {
-      "date": "2026-12-22",
-      "status": 200,
-      "data": [
-        "python/cpython",
-        "https://github.com/python/cpython"
-      ]
+      "date": "2026-12-23",
+      "error": "HTTP Error 403: rate limit exceeded"
     },
     "xml": {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "error": "HTTP Error 403: Forbidden"
     }
   }
